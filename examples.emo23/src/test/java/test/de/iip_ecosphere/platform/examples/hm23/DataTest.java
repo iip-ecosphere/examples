@@ -40,7 +40,7 @@ import iip.datatypes.PlcOutputImpl;
  * 
  * @author Holger Eichelberger, SSE
  */
-public class DataTest {
+public class DataTest extends AbstractTest {
     
     /**
      * Tests PLC data.

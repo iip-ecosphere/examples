@@ -30,7 +30,7 @@ import de.iip_ecosphere.platform.support.TimeUtils;
  * 
  * @author Holger Eichelberger, SSE
  */
-public class CarsYamlTest {
+public class CarsYamlTest extends AbstractTest {
     
     /**
      * Tests the cars yaml.

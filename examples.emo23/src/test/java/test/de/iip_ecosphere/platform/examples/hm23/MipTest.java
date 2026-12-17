@@ -26,6 +26,7 @@ import iip.datatypes.MipMqttInputImpl;
 import iip.datatypes.MipMqttOutput;
 import iip.datatypes.MipMqttOutputImpl;
 import iip.serializers.MipAiPythonOutputImplSerializer;
+
 import org.junit.Assert;
 
 /**
@@ -33,8 +34,8 @@ import org.junit.Assert;
  * 
  * @author Holger Eichelberger, SSE
  */
-public class MipTest {
-
+public class MipTest extends AbstractTest {
+    
     /**
      * Tests MIP serialization (data pruning problem).
      * 

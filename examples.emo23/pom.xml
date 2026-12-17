@@ -241,6 +241,28 @@
                            <!-- sync exclusions with build-classpath -->
                        </configuration>
                    </execution>
+                   <!-- basic oktoflow plugins so that tests can work -->
+                     <execution>
+                        <id>okto plugins</id>
+                        <goals>
+                            <goal>unpack-plugins</goal>
+                        </goals>
+                        <phase>test-compile</phase>
+                        <configuration>
+                            <plugins>
+                                <plugin>
+                                    <artifactId>support.json-jackson</artifactId>
+                                </plugin>
+                                <plugin>
+                                    <artifactId>support.yaml-snakeyaml</artifactId>
+                                </plugin>
+                                <plugin>
+                                    <artifactId>support.commons-apache</artifactId>
+                                </plugin>
+                            </plugins>
+                            <version>${iip.version}</version>
+                        </configuration>
+                    </execution>
                  </executions>
                </plugin>
                <plugin>
